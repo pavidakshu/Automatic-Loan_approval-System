@@ -1,0 +1,1 @@
+💰 Loan Approval Intelligence Dashboard built using Streamlit and Machine Learning. Features interactive visualizations, model comparison, SHAP explainability, and real-time loan prediction using Logistic Regression, Random Forest, Decision Tree, and XGBoost with Power BI–style analytics.
